@@ -1,0 +1,15 @@
+{
+  "id": "qoq-med3-multimodal-clinical-reasoning",
+  "title": "QoQ-Med3: a multimodal reasoning foundation model for clinical analysis",
+  "authors": ["David Dai", "Jeannie She", "Jiaee Cheong", "Xing Han", "Carl Harris", "Haowen Wei", "Farzan Vahedifard", "Suchi Saria", "Robert Stevens", "Paul Liang"],
+  "venue": "npj Digital Medicine",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41746-026-02945-3",
+  "abstract": "Multimodal reasoning-based foundation models (MRFMs) hold considerable promise for addressing key challenges in medical practice, yet their readiness for real-world deployment remains insufficiently explored. To bridge this gap, we developed two MRFMs (QoQ-Med3 and QoQ-Med3-MIMIC) and systematically evaluated their (i) generalizability to previously unseen clinical modalities and tasks, (ii) transferability to held-out datasets collected across different clinical sites, and (iii) robustness to real-world challenges like cross-site heterogeneity. Our results demonstrate that these models can learn transferable representations across modalities, tasks, and heterogeneous clinical datasets. QoQ-Med3 achieves an overall balanced accuracy of 71.3% and a F1 of 0.349, superceding all open-source and closed-source models, including GPT-4o, with particularly pronounced gains in understudied modalities such as ultrasound and mammography. The model trained on public clinical data only generalized to both the held-out MIMIC-IV and the private JHU PMAP dataset collected at Johns Hopkins University hospital. In addition, the extrinsic hallucination rates are reduced by 44.4 percent after training. Collectively, our findings highlight both the potential of multimodal reasoning-based clinical foundation models and the critical next steps required to make them robust and reliable for real-world deployment.",
+  "axes": ["기관 간 일반화", "희귀 소견 자료 증강"],
+  "takeaway": "여러 임상 사이트의 이질적 데이터에 걸쳐 전이 가능한 표현을 학습한 다중모달 추론 기반 모델이 공개 데이터로만 학습해도 별도 기관의 보류 데이터셋(held-out)에서 일반화되었다.",
+  "relevance": "우리 코호트는 5개 기관, 9개 장비에 걸쳐 수집되어 기관 간 이질성이 존재하며, 소수 소견(Nodule, Fibrosis, Pneumothorax 등 5~7건 수준)의 표본 부족 문제도 겹쳐 있어, 서로 다른 사이트의 held-out 데이터에 대한 일반화 성능을 강조한 이 연구의 문제의식과 직접 연결된다.",
+  "caveat": "이 연구는 흉부 X-ray에 국한되지 않은 범용 다중모달 모델이며 우리 코호트와 동일한 findings_label 체계나 장비 조건에서 평가되지 않아, 보고된 균형 정확도(71.3%)가 우리 데이터에 그대로 적용될지는 확인되지 않는다.",
+  "check": "우리 기관별(INST01–05) 하위 코호트를 held-out으로 나누어, 특정 기관에서 학습한 모델이 다른 기관 데이터에 대해 얼마나 성능이 유지되는지 우선 확인해볼 만하다."
+}
